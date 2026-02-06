@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Love 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to top, #ff758f, #ffccd5);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.3rem;
+    }
+
+    .emoji {
+      position: absolute;
+      font-size: 30px;
+      animation: rise 5s linear infinite;
+    }
+
+    @keyframes rise {
+      0% { transform: translateY(100vh); opacity: 1; }
+      100% { transform: translateY(-10vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>Aww I lovee youu 🫶🏻💖</h1>
+<p>Good 😌 pehle krna chahiye tha<br>but I lovee youu 🫂</p>
+
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7e79f49d87.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const emojis = ["🎈", "🎉", "❤️", "💖"];
+
+  setInterval(() => {
+    const e = document.createElement("div");
+    e.className = "emoji";
+    e.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+    e.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(e);
+
+    setTimeout(() => e.remove(), 5000);
+  }, 400);
+</script>
+
+</body>
+</html>
